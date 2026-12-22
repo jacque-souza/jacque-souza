@@ -12,7 +12,3 @@ Analista de Dados em transição de carreira, unindo mais de 13 anos de experiê
 ## Projeto em destaque
 
 - **[Análise e Projeção de Dados Meteorológicos com Python](https://github.com/jacque-souza/controle-meteorologico):** Coleta automatizada de registros climáticos via API (`Requests`), limpeza de DataFrames com `Pandas` e análise de séries temporais.
-
-## Onde me encontrar
-
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com/in/jacque-souza/)
